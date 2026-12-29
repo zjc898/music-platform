@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="mp-theme-lumen" data-theme="lumen" data-mode="night">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LUMEN 声屿 · 把夜晚调成你的频率" />
+  <title>LUMEN 声屿 · 把夜晚调成你的频率</title>
+  <script>
+    (function () {
+      // 默认夜间（暗色聆听室），可一键切换为日间（白色主题）
+      var mode = 'night'
+      try {
+        mode = localStorage.getItem('mp_mode') || 'night'
+      } catch (e) {}
+      if (mode !== 'day' && mode !== 'night') mode = 'night'
+      document.documentElement.dataset.mode = mode
+    })()
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

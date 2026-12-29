@@ -1,0 +1,18 @@
+/* 全局最小基础样式；LUMEN 声屿的设计系统样式见 styles/theme.css 与 styles/admin.css */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+  margin: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  background: #0b0c10;
+}

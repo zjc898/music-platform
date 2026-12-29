@@ -1,0 +1,88 @@
+/* ============================================================
+   LUMEN 声屿 · 日间模式补充样式（html[data-mode="day"]）
+   夜间（默认）为暗色聆听室；日间为白底深字。
+   通用组件已通过 styles/theme.css 中的语义变量自动适配，
+   这里只处理仍带有写死的深色背景的结构块。
+   ============================================================ */
+
+html.mp-theme-lumen[data-mode='day'] {
+  background: var(--bg);
+  color-scheme: light;
+}
+
+html.mp-theme-lumen[data-mode='day'] body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ---------- 登录页：右侧表单区随日间变白，左侧海报视觉保持暗色 ---------- */
+/* 左侧海报保持夜间配色（局部重新声明变量，不影响右侧表单） */
+html.mp-theme-lumen[data-mode='day'] .auth-visual {
+  color: #f3f0e8;
+  --text: #f3f0e8;
+  --text-soft: #c9c7c0;
+  --muted: #8e93a3;
+  --dim: #666b7a;
+  --line: rgba(244, 241, 232, 0.09);
+  --line-strong: rgba(244, 241, 232, 0.18);
+  --surface: #14161d;
+  --surface-2: #1b1e27;
+  --lime: #d9ff5f;
+  --lime-soft: #e9ff9e;
+  --lime-rgb: 217, 255, 95;
+  --accent: #d9ff5f;
+  --fg-rgb: 244, 241, 232;
+  --ink-rgb: 255, 255, 255;
+  --shadow-rgb: 0, 0, 0;
+  --dim: #666b7a;
+}
+
+html.mp-theme-lumen[data-mode='day'] .auth-page {
+  background:
+    radial-gradient(700px 500px at 10% 8%, rgba(111, 148, 0, 0.1), transparent 64%),
+    radial-gradient(720px 520px at 92% 92%, rgba(226, 83, 43, 0.07), transparent 64%),
+    var(--bg);
+}
+
+html.mp-theme-lumen[data-mode='day'] .auth-shell {
+  border-color: rgba(18, 20, 26, 0.12);
+  box-shadow: 0 40px 90px rgba(28, 34, 48, 0.16);
+}
+
+html.mp-theme-lumen[data-mode='day'] .auth-panel {
+  background: var(--surface);
+}
+
+html.mp-theme-lumen[data-mode='day'] .text-link,
+html.mp-theme-lumen[data-mode='day'] .demo-copy strong i {
+  color: var(--accent);
+}
+
+html.mp-theme-lumen[data-mode='day'] .demo-card {
+  border-color: var(--line-strong);
+  background: rgba(18, 20, 26, 0.025);
+}
+
+/* ---------- 用户中心头图：日间改为浅色卡片 ---------- */
+html.mp-theme-lumen[data-mode='day'] .user-hero {
+  background:
+    radial-gradient(circle at 86% 12%, rgba(111, 148, 0, 0.16), transparent 44%),
+    radial-gradient(circle at 6% 100%, rgba(255, 112, 67, 0.1), transparent 42%),
+    linear-gradient(145deg, #ffffff, #edf0e3 72%);
+}
+
+/* ---------- 首页编辑精选卡片：日间改为浅色卡片 ---------- */
+html.mp-theme-lumen[data-mode='day'] .editor-pick {
+  background:
+    radial-gradient(circle at 74% 22%, rgba(111, 148, 0, 0.14), transparent 44%),
+    linear-gradient(160deg, #ffffff, #edf0e3 72%);
+}
+
+/* ---------- 表单控件在日间为白底 ---------- */
+html.mp-theme-lumen[data-mode='day'] .form-control {
+  background: #ffffff;
+}
+
+html.mp-theme-lumen[data-mode='day'] .form-control:focus {
+  background: #ffffff;
+}
