@@ -6,4 +6,5 @@ frontend/dist/
 .vscode/
 *.iml
 backup/
+uploads/
 .DS_Store
